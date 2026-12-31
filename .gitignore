@@ -1,0 +1,9 @@
+# voice tools and models: recreate with setup.sh
+.tools/
+# rendered videos: GitHub rejects files over 100 MB
+**/renders/
+**/.hyperframes/
+node_modules/
+__pycache__/
+*.mp4
+.claude/settings.local.json

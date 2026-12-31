@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" /><title>Law 1: Never Outshine the Master</title>
+<script src="assets/lib/gsap.min.js"></script><script src="assets/lib/SplitText.min.js"></script><script src="assets/timing.js"></script>
+<style>
+@font-face{font-family:Cinzel;font-weight:500;src:url(assets/fonts/cinzel-latin-500-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(assets/fonts/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:900;src:url(assets/fonts/cinzel-latin-900-normal.woff2)}
+@font-face{font-family:Garamond;font-weight:500;src:url(assets/fonts/eb-garamond-latin-500-normal.woff2)}
+@font-face{font-family:Garamond;font-weight:500;font-style:italic;src:url(assets/fonts/eb-garamond-latin-500-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;color:#efe5d3;font-family:Cinzel;font-weight:700}
+#film,#stage{position:absolute;inset:0;width:1920px;height:1080px}
+#cv{position:absolute;inset:0}
+.t{position:absolute;left:0;width:1920px;text-align:center;visibility:hidden;line-height:1.05;text-shadow:0 4px 30px #000,0 0 6px #000}
+.l{text-align:left}.r{color:#ff4a4a}.g{color:#ffc76e}.it{font-family:Garamond;font-style:italic;font-weight:500}
+.cap{position:absolute;left:160px;width:1600px;bottom:58px;text-align:center;visibility:hidden;font:500 46px/1.2 Garamond;color:#fff7e8;text-shadow:0 0 5px #000,0 2px 10px #000,0 0 26px #000}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DUR__" data-width="1920" data-height="1080" data-fps="30">
+<div id="film" class="clip" data-start="0" data-duration="__DUR__" data-track-index="0">
+<canvas id="cv" width="1920" height="1080"></canvas>
+<div id="stage">
+ <div class="t" id="h2" style="top:75px;font-size:120px">A mistake</div>
+ <div class="t g" id="h3" style="top:75px;font-size:120px">A great job</div>
+ <div class="t" id="p1a" style="top:130px;font-size:150px;font-weight:900;letter-spacing:.12em">France</div>
+ <div class="t it g" id="p1b" style="top:300px;font-size:64px">17 August 1661</div>
+ <div class="t l g" id="p2a" style="left:640px;width:1000px;top:120px;font-size:84px">Nicolas Fouquet</div>
+ <div class="t l it" id="p2b" style="left:644px;width:1000px;top:222px;font-size:50px">finance minister to the king</div>
+ <div class="t l g" id="p4a" style="left:560px;width:700px;top:120px;font-size:84px">Louis XIV</div>
+ <div class="t l it" id="p4b" style="left:564px;width:700px;top:222px;font-size:50px">king of France</div>
+ <div class="t it" id="a1a" style="top:200px;font-size:70px"><span id="day">17 August</span> 1661</div>
+ <div class="t r" id="a1b" style="top:380px;font-size:210px;font-weight:900">Arrested</div>
+ <div class="t it" id="a2a" style="top:230px;font-size:60px">The court’s sentence</div>
+ <div class="t" id="a2b" style="top:380px;font-size:160px"><span style="position:relative;display:inline-block">Banishment<i id="strike" style="position:absolute;left:-3%;top:47%;width:106%;height:16px;background:#d6161f;transform-origin:0 50%"></i></span></div>
+ <div class="t r" id="a3" style="top:290px;font-size:190px;font-weight:900">For life</div>
+ <div class="t" id="a4" style="top:230px;font-size:150px"><span id="yr">1661</span></div>
+ <div class="t it" id="a4b" style="top:400px;font-size:58px">died a prisoner</div>
+ <div class="t it" id="l1a" style="top:330px;font-size:76px">The first law of power</div>
+ <div class="t g" id="l2a" style="top:255px;font-size:92px">Never</div>
+ <div class="t" id="l2b" style="top:360px;font-size:158px;font-weight:900">Outshine</div>
+ <div class="t g" id="l2c" style="top:545px;font-size:92px">the Master</div>
+ <div class="t l" id="w1a" style="left:900px;width:900px;top:330px;font-size:78px;line-height:1.15">The 48 Laws<br />of Power</div>
+ <div class="t l it g" id="w1b" style="left:904px;width:900px;top:530px;font-size:54px">Robert Greene</div>
+ <div class="t" id="w2a" style="left:1030px;width:600px;top:835px;font-size:46px">Them</div>
+ <div class="t g" id="w2b" style="left:600px;width:200px;top:835px;font-size:46px">You</div>
+ <div class="t g" id="w3a" style="left:160px;width:800px;top:150px;font-size:96px">Talent</div>
+ <div class="t" id="w4a" style="top:650px;font-size:240px;font-weight:900;color:#fff1e2">Threat</div>
+ <div class="t l" id="s2a" style="left:170px;width:900px;top:200px;font-size:60px">The praise stops</div>
+ <div class="t l" id="s3a" style="left:170px;width:1000px;top:290px;font-size:60px">They meet without you</div>
+ <div class="t r" id="s4a" style="left:130px;width:940px;top:420px;font-size:190px;font-weight:900">Gone</div>
+ <div class="t" id="g1a" style="top:390px;font-size:128px">How do you survive?</div>
+ <div class="t l g" id="g2a" style="left:150px;width:560px;top:270px;font-size:130px;font-weight:900">1610</div>
+ <div class="t l" id="g2b" style="left:154px;width:560px;top:420px;font-size:56px">Galileo Galilei</div>
+ <div class="t l it" id="g3a" style="left:154px;width:600px;top:505px;font-size:50px">four moons, named<br />the Medicean Stars</div>
+ <div class="t l it g" id="g4a" style="left:154px;width:620px;top:650px;font-size:50px">his reward: court philosopher<br />and mathematician</div>
+ <div class="t g" id="r1n" style="left:130px;width:500px;top:530px;font-size:70px">I</div><div class="t" id="r1a" style="left:130px;width:500px;top:630px;font-size:52px;line-height:1.2">Share the<br />credit upward</div>
+ <div class="t g" id="r2n" style="left:710px;width:500px;top:530px;font-size:70px">II</div><div class="t" id="r2a" style="left:710px;width:500px;top:630px;font-size:52px;line-height:1.2">Ask for<br />their advice</div>
+ <div class="t g" id="r3n" style="left:1290px;width:500px;top:530px;font-size:70px">III</div><div class="t" id="r3a" style="left:1225px;width:630px;top:630px;font-size:52px;line-height:1.2">Never make them<br />look small in public</div>
+ <div class="t" id="x1a" style="top:70px;font-size:88px">One exception</div>
+ <div class="t it" id="x1b" style="top:745px;font-size:62px">a power that is already fading</div>
+ <div class="t r" id="x2a" style="top:755px;font-size:110px;font-weight:900">Be very sure</div>
+ <div class="t" id="e3a" style="top:440px;font-size:150px;font-weight:900">Look again</div>
+ <div class="t" id="z1" style="top:360px;font-size:104px;font-weight:900;line-height:1.15">Never outshine<br />the Master</div>
+ <div class="t it g" id="z2" style="top:640px;font-size:50px">Law 1 of The 48 Laws of Power by Robert Greene</div>
+</div>
+<div id="caps"></div>
+</div>
+<audio id="voice" src="assets/voice.wav" data-start="0" data-duration="__DUR__" data-track-index="1" data-volume="1"></audio>
+<audio id="score" src="assets/score.wav" data-start="0" data-duration="__DUR__" data-track-index="2" data-volume="0.8"></audio>
+</div>
+<script src="assets/scenes.js"></script>
+<script>
+gsap.registerPlugin(SplitText);
+const {s,e,Q,L,draw}=FILM,D=TIMING.duration,tl=gsap.timeline({paused:true});
+// Visibility is computed from the clock, never tweened, so seeking in any order is safe.
+const WIN=[];const win=(id,a,b)=>WIN.push([typeof id==="string"?document.querySelector(id):id,a,b]);
+const clock={v:0,get t(){return this.v},set t(x){this.v=x;draw(x);for(const[n,a,b]of WIN)n.style.visibility=x>=a&&x<b?"visible":"hidden"}};
+tl.fromTo(clock,{t:0},{t:D,duration:D,ease:"none"},0);
+const off=(id,b,d=.35)=>tl.fromTo(id,{opacity:1},{opacity:0,duration:d,ease:"power1.in",immediateRender:false},b-d);
+// letters drift out of the dark
+function rise(id,a,b){win(id,a,b);const w=new SplitText(id,{type:"words,chars"});tl.fromTo(w.chars,{opacity:0,y:34,rotationX:-70},{opacity:1,y:0,rotationX:0,duration:.6,ease:"power3.out",stagger:.028},a);off(id,b)}
+function slam(id,a,b,d=.35){win(id,a-.1,b);tl.fromTo(id,{opacity:0,scale:1.9},{opacity:1,scale:1,duration:.2,ease:"power4.in"},a-.1);tl.fromTo(id,{scale:1},{scale:1.035,duration:Math.max(.2,b-a-.1),ease:"none",immediateRender:false},a+.1);off(id,b,d)}
+function fade(id,a,b){win(id,a,b);tl.fromTo(id,{opacity:0,y:16},{opacity:1,y:0,duration:.6,ease:"power2.out"},a);off(id,b)}
+rise("#h2",s("h2")+.9,s("h3")+.2); rise("#h3",s("h3")+.7,Q.burst-.05);
+rise("#p1a",s("p1"),s("p2")); fade("#p1b",s("p1")+.9,s("p2"));
+rise("#p2a",s("p2")+.1,s("p3")+.2); fade("#p2b",s("p2")+1.1,s("p3")+.2);
+rise("#p4a",s("p4")+1.9,s("p5")+.1); fade("#p4b",s("p4")+2.4,s("p5")+.1);
+fade("#a1a",s("a1")+.02,s("a2")); const days=[...Array(15)].map((_,i)=>(17+i)+" August").concat([1,2,3,4,5].map(i=>i+" September"));
+const day={v:0,get i(){return this.v},set i(x){this.v=x;document.getElementById("day").textContent=days[Math.round(x)]}};
+tl.fromTo(day,{i:0},{i:19,duration:1.71,ease:"none"},s("a1")+.1); slam("#a1b",s("a1")+2.05,s("a2"));
+fade("#a2a",s("a2"),Q.bars-.05); rise("#a2b",s("a2")+1.2,Q.bars-.05); tl.fromTo("#strike",{scaleX:0},{scaleX:1,duration:.3,ease:"power3.in"},s("a3")+.3);
+slam("#a3",e("a3")-.55,s("a4")-.05,.25);
+fade("#a4",s("a4"),s("l1")-.45); const yr={v:1661,get y(){return this.v},set y(x){this.v=x;document.getElementById("yr").textContent=Math.round(x)}}; tl.fromTo(yr,{y:1661},{y:1680,duration:2.1,ease:"power1.inOut"},s("a4")+.2); fade("#a4b",s("a4")+2.2,s("l1")-.45);
+rise("#l1a",s("l1")+.1,s("l2")-.1);
+slam("#l2a",s("l2")+.05,s("w1")-.35);slam("#l2b",s("l2")+.62,s("w1")-.35);slam("#l2c",e("l2")-.5,s("w1")-.35);
+rise("#w1a",s("w1")+.4,s("w2")-.1);fade("#w1b",s("w1")+2.1,s("w2")-.1);
+fade("#w2a",s("w2")+.3,s("w4")-.1);fade("#w2b",s("w2")+.6,s("w4")-.1);rise("#w3a",e("w3")-.7,s("w4")-.05);
+slam("#w4a",s("w4")+.55,s("s1")-.3);
+rise("#s2a",s("s2"),e("s4")-.4);rise("#s3a",s("s3"),e("s4")-.4);slam("#s4a",e("s4")-.42,s("g1")-.4);
+rise("#g1a",s("g1"),s("g2")-.15);
+rise("#g2a",s("g2")+.1,s("r1")-.4);fade("#g2b",s("g2")+.9,s("r1")-.4);fade("#g3a",s("g3")+3,s("r1")-.4);fade("#g4a",s("g4")+2.2,s("r1")-.4);
+for(const k of["r1","r2","r3"]){fade("#"+k+"n",s(k),s("x1")-.4);rise("#"+k+"a",s(k)+.7,s("x1")-.4)}
+rise("#x1a",s("x1")+.2,s("x2"));fade("#x1b",s("x1")+2,s("x2"));slam("#x2a",s("x2")+.3,s("e1")-.5);
+win("#e3a",s("e3"),Q.sting);rise("#z1",Q.sting+1.75,D);fade("#z2",Q.sting+2.3,D);
+// captions; skipped where the same words already fill the screen
+const skip=["l2","w4","e3","x2","g1"],caps=document.getElementById("caps");
+for(const[li,l]of TIMING.lines.entries()){const nx=TIMING.lines[li+1];if(skip.includes(l.id))continue;const parts=l.text.match(/[^.?:]+[.?:]?/g).map(x=>x.trim()).filter(Boolean),n=parts.reduce((a,p)=>a+p.length+7,0);let a=l.start-.06;const span=l.end-l.start+.1;
+ parts.forEach((p,i)=>{const b=i===parts.length-1?Math.min(l.end+.3,nx?nx.start-.06:D):a+span*(p.length+7)/n;const d=document.createElement("div");d.className="cap";d.textContent=p;caps.appendChild(d);win(d,a,b);a=b})}
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;tl.seek(0);draw(0);
+</script>
+</body>
+</html>
